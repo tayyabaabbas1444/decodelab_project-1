@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Trailhead</title>
+  <meta name="description" content="About Trailhead: why we built a trail log for hikers." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html" aria-label="Trailhead home">
+        <span class="logo-mark" aria-hidden="true">⛰</span>
+        <span class="logo-text">Trailhead</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+        <span class="sr-only">Menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <a href="index.html" class="nav-link">Trails</a>
+        <a href="mylog.html" class="nav-link">My Log</a>
+        <a href="saved.html" class="nav-link">Saved</a>
+        <a href="about.html" class="nav-link is-active">About</a>
+        <a href="login.html" class="btn btn-outline">Log In</a>
+        <button class="btn btn-primary">Log a Hike</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="about-content">
+
+    <section class="about-hero" aria-labelledby="aboutHeading">
+      <h1 id="aboutHeading">Built by hikers, for hikers.</h1>
+      <p>Trailhead started as a shared notebook passed between three friends after every weekend hike. Now it's a place for anyone to log trail conditions and help the next person plan a better trip.</p>
+    </section>
+
+    <section class="about-section" aria-labelledby="missionHeading">
+      <h2 id="missionHeading" class="section-title">Our Mission</h2>
+      <p>Trail conditions change with the seasons, but most trail info online doesn't. We wanted a log that stays current — real notes from people who were just out there, not a static description written years ago.</p>
+    </section>
+
+    <section class="about-section" aria-labelledby="valuesHeading">
+      <h2 id="valuesHeading" class="section-title">What We Care About</h2>
+      <div class="value-grid">
+        <article class="value-card">
+          <h3>Accuracy over polish</h3>
+          <p>A muddy, honest note beats a pretty description every time.</p>
+        </article>
+        <article class="value-card">
+          <h3>Accessible to everyone</h3>
+          <p>Built with screen readers, keyboards, and slow connections in mind.</p>
+        </article>
+        <article class="value-card">
+          <h3>No gatekeeping</h3>
+          <p>Every trail, from a paved loop to an alpine scramble, belongs here.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section" aria-labelledby="teamHeading">
+      <h2 id="teamHeading" class="section-title">The Team</h2>
+      <div class="team-grid">
+        <article class="team-card">
+          <h3>Sara Iqbal</h3>
+          <p>Founder &amp; trail data</p>
+        </article>
+        <article class="team-card">
+          <h3>Daniyal Raza</h3>
+          <p>Frontend &amp; design</p>
+        </article>
+        <article class="team-card">
+          <h3>Ayesha Khan</h3>
+          <p>Community &amp; content</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 Trailhead. Built for the trail, one log at a time.</p>
+      <nav aria-label="Footer">
+        <a href="#">Privacy</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

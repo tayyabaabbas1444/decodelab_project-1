@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Log — Trailhead</title>
+  <meta name="description" content="Your personal hiking log and stats." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html" aria-label="Trailhead home">
+        <span class="logo-mark" aria-hidden="true">⛰</span>
+        <span class="logo-text">Trailhead</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+        <span class="sr-only">Menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <a href="index.html" class="nav-link">Trails</a>
+        <a href="mylog.html" class="nav-link is-active">My Log</a>
+        <a href="saved.html" class="nav-link">Saved</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="login.html" class="btn btn-outline">Log In</a>
+        <button class="btn btn-primary">Log a Hike</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page-content">
+
+    <section class="page-hero" aria-labelledby="mylogHeading">
+      <h1 id="mylogHeading">My Log</h1>
+      <p>Every hike you've recorded, in one place.</p>
+    </section>
+
+    <section aria-labelledby="statsHeading">
+      <h2 id="statsHeading" class="sr-only">Your stats</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-number">12</span>
+          <span class="stat-label">Hikes logged</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">58.4</span>
+          <span class="stat-label">Miles this year</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">3</span>
+          <span class="stat-label">New trails tried</span>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="entriesHeading">
+      <h2 id="entriesHeading" class="section-title">Recent Entries</h2>
+      <ul class="log-list">
+        <li class="log-entry">
+          <div class="log-entry-main">
+            <h3>Ridgeline Loop</h3>
+            <p>Perfect morning weather, trail was dry and clear the whole way.</p>
+          </div>
+          <div class="log-entry-meta">
+            <span class="badge badge-easy">easy</span>
+            <time datetime="2026-08-02">Aug 2, 2026</time>
+          </div>
+        </li>
+        <li class="log-entry">
+          <div class="log-entry-main">
+            <h3>Copper Basin Trail</h3>
+            <p>Bring poles — the last mile is loose rock after the switchbacks.</p>
+          </div>
+          <div class="log-entry-meta">
+            <span class="badge badge-moderate">moderate</span>
+            <time datetime="2026-07-19">Jul 19, 2026</time>
+          </div>
+        </li>
+        <li class="log-entry">
+          <div class="log-entry-main">
+            <h3>Fern Gully Path</h3>
+            <p>Muddy near the creek crossing, otherwise easy footing throughout.</p>
+          </div>
+          <div class="log-entry-meta">
+            <span class="badge badge-moderate">moderate</span>
+            <time datetime="2026-06-28">Jun 28, 2026</time>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 Trailhead. Built for the trail, one log at a time.</p>
+      <nav aria-label="Footer">
+        <a href="#">Privacy</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

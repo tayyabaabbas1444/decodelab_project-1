@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saved — Trailhead</title>
+  <meta name="description" content="Trails you've saved to hike later." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html" aria-label="Trailhead home">
+        <span class="logo-mark" aria-hidden="true">⛰</span>
+        <span class="logo-text">Trailhead</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+        <span class="sr-only">Menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <a href="index.html" class="nav-link">Trails</a>
+        <a href="mylog.html" class="nav-link">My Log</a>
+        <a href="saved.html" class="nav-link is-active">Saved</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="login.html" class="btn btn-outline">Log In</a>
+        <button class="btn btn-primary">Log a Hike</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page-content">
+
+    <section class="page-hero" aria-labelledby="savedHeading">
+      <h1 id="savedHeading">Saved Trails</h1>
+      <p>Trails you've bookmarked to hike next.</p>
+    </section>
+
+    <section aria-labelledby="savedListHeading">
+      <h2 id="savedListHeading" class="sr-only">Your saved trails</h2>
+      <div class="trail-grid" id="savedGrid">
+        <!-- Cards are rendered by script.js -->
+      </div>
+      <p class="empty-state" id="emptyState" hidden>
+        No saved trails yet. Browse <a href="index.html">Trails</a> and tap the star to save one.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 Trailhead. Built for the trail, one log at a time.</p>
+      <nav aria-label="Footer">
+        <a href="#">Privacy</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

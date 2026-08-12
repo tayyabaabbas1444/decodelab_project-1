@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trailhead — Trail Log</title>
+  <meta name="description" content="Trailhead: log and browse hiking trail notes." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html" aria-label="Trailhead home">
+        <span class="logo-mark" aria-hidden="true">⛰</span>
+        <span class="logo-text">Trailhead</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+        <span class="sr-only">Menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <a href="index.html" class="nav-link is-active">Trails</a>
+        <a href="mylog.html" class="nav-link">My Log</a>
+        <a href="saved.html" class="nav-link">Saved</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="login.html" class="btn btn-outline">Log In</a>
+        <button class="btn btn-primary">Log a Hike</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <aside class="sidebar" aria-label="Filter trails">
+      <h2 class="sidebar-title">Filter</h2>
+
+      <fieldset class="filter-group">
+        <legend>Difficulty</legend>
+        <label><input type="checkbox" class="difficulty-filter" value="easy" checked /> Easy</label>
+        <label><input type="checkbox" class="difficulty-filter" value="moderate" checked /> Moderate</label>
+        <label><input type="checkbox" class="difficulty-filter" value="hard" checked /> Hard</label>
+      </fieldset>
+
+      <fieldset class="filter-group">
+        <legend>Sort by</legend>
+        <label><input type="radio" name="sort" value="name" checked /> Name</label>
+        <label><input type="radio" name="sort" value="distance" /> Distance</label>
+      </fieldset>
+
+      <p class="sidebar-note">Showing <span id="resultCount">0</span> trails</p>
+    </aside>
+
+    <main id="main" class="content">
+      <section class="hero" aria-labelledby="heroHeading">
+        <h1 id="heroHeading">Where are you headed this weekend?</h1>
+        <p>Browse logged trails, check the conditions, and add your own notes for the next hiker.</p>
+      </section>
+
+      <section aria-labelledby="trailsHeading">
+        <h2 id="trailsHeading" class="section-title">Trail Log</h2>
+        <div class="trail-grid" id="trailGrid">
+          <!-- Cards are rendered by script.js -->
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 Trailhead. Built for the trail, one log at a time.</p>
+      <nav aria-label="Footer">
+        <a href="#">Privacy</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
